@@ -1,9 +1,9 @@
 package com.ulms.security;
 
-import com.ulms.auth.Role;
-import com.ulms.auth.RoleRepository;
-import com.ulms.auth.User;
-import com.ulms.auth.UserRepository;
+import com.ulms.auth.entity.Role;
+import com.ulms.auth.repository.RoleRepository;
+import com.ulms.auth.entity.User;
+import com.ulms.auth.repository.UserRepository;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
